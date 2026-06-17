@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "m0L690Nnnuc=",
+  "success": true,
+  "projectFilePath": "E:\\LoginBackEnd\\LoginApi\\LoginApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wjy59\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\wjy59\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\wjy59\\.nuget\\packages\\mysqlconnector\\2.6.0\\mysqlconnector.2.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

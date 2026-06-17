@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Study\\Unity\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37014AF6-749A-445F-366C-CDEF3C328FEF}|Assembly-CSharp.csproj|e:\\study\\unity\\login\\assets\\script\\pageswiper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37014AF6-749A-445F-366C-CDEF3C328FEF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\pageswiper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37014AF6-749A-445F-366C-CDEF3C328FEF}|Assembly-CSharp.csproj|e:\\study\\unity\\login\\assets\\script\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37014AF6-749A-445F-366C-CDEF3C328FEF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PageSwiper.cs",
+              "DocumentMoniker": "E:\\Study\\Unity\\Login\\Assets\\Script\\PageSwiper.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PageSwiper.cs",
+              "ToolTip": "E:\\Study\\Unity\\Login\\Assets\\Script\\PageSwiper.cs",
+              "RelativeToolTip": "Assets\\Script\\PageSwiper.cs",
+              "ViewState": "AQIAAJsAAAAAAAAAAAAiwLsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:44:42.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginManager.cs",
+              "DocumentMoniker": "E:\\Study\\Unity\\Login\\Assets\\Script\\LoginManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LoginManager.cs",
+              "ToolTip": "E:\\Study\\Unity\\Login\\Assets\\Script\\LoginManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LoginManager.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAQwHIAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:47:29.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
